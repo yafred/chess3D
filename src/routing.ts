@@ -6,6 +6,9 @@ export default function Routing(ctrl: Ctrl) {
   // force 3D
   localStorage.setItem('chessground3d', 'true');
 
+  if (ctrl.auth.me && new URLSearchParams(location.search).has('code')) {
+    history.replaceState({}, '', BASE_PATH || '/');
+  }
   normalizeHashbangFragment();
   page.base(BASE_PATH);
   const openSpectate = (id: string) => {
@@ -14,9 +17,6 @@ export default function Routing(ctrl: Ctrl) {
   page('/', async ctx => {
     if (ctx.path !== '/') {
       return;
-    }
-    if (ctx.querystring.includes('code=liu_')) {
-      history.pushState({}, '', BASE_PATH || '/');
     }
     ctrl.openHome();
   });
