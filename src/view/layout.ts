@@ -12,15 +12,16 @@ export default function layout(ctrl: Ctrl, body: MaybeVNodes): VNode {
     ctrl.page === 'game' || ctrl.page === 'tv' || ctrl.page === 'puzzle' || ctrl.page === 'spectate';
 
   return h('body', [
-    renderNavBar(ctrl),
+    renderNavBar(ctrl, fullBleed),
     h(
       `div.app-shell__content.app-shell__content--${ctrl.page}`,
+      { class: { 'app-shell__content--aside-open': ctrl.asideOpen } },
       fullBleed ? body : [h('div.container', body)],
     ),
   ]);
 }
 
-const renderNavBar = (ctrl: Ctrl) =>
+const renderNavBar = (ctrl: Ctrl, hasAside: boolean) =>
   h('header.navbar.navbar-expand-md.navbar-dark.bg-dark', [
     h('div.container', [
       h(
@@ -30,6 +31,17 @@ const renderNavBar = (ctrl: Ctrl) =>
         },
         '(li)chess3D',
       ),
+      hasAside
+        ? h(
+            'button.btn.btn-sm.btn-outline-light.d-md-none.ms-auto.me-2',
+            {
+              class: { active: ctrl.asideOpen },
+              attrs: { type: 'button', 'aria-expanded': ctrl.asideOpen, 'aria-label': 'Toggle game panel' },
+              on: { click: ctrl.toggleAside },
+            },
+            '⚙',
+          )
+        : undefined,
       h(
         'button.navbar-toggler',
         {

@@ -14,6 +14,7 @@ export class Ctrl {
   auth: Auth = new Auth();
   stream?: Stream;
   page: Page = 'home';
+  asideOpen = false;
   games = new OngoingGames();
   private watchGameRequest = 0;
   game?: GameCtrl;
@@ -24,6 +25,11 @@ export class Ctrl {
   puzzle?: PuzzleCtrl;
 
   constructor(readonly redraw: () => void) {}
+
+  toggleAside = () => {
+    this.asideOpen = !this.asideOpen;
+    this.redraw();
+  };
 
   openHome = async () => {
     this.page = 'home';

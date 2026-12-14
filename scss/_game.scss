@@ -164,7 +164,11 @@
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 767.98px) {
+  .app-shell__content:not(.app-shell__content--aside-open) .game-page__left-float {
+    display: none;
+  }
+
   .game-page {
     &__left-float {
       top: auto;
