@@ -199,7 +199,7 @@ importers:
         version: 0.185.4
       chessground3D:
         specifier: github:yafred/chessground3D
-        version: https://codeload.github.com/yafred/chessground3D/tar.gz/a9a27dc0d0f707cf7655df76f99dd6c0c4730a17
+        version: https://codeload.github.com/yafred/chessground3D/tar.gz/80c07376ce04867c1e49b830a0ea3c5d81792ada
       http-server:
         specifier: ^14.1.1
         version: 14.1.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
@@ -870,8 +870,8 @@ packages:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
     engines: {node: '>=10'}
 
-  chessground3D@https://codeload.github.com/yafred/chessground3D/tar.gz/a9a27dc0d0f707cf7655df76f99dd6c0c4730a17:
-    resolution: {gitHosted: true, integrity: sha512-D5xbQ7e4ICzIQDA/VEwPsNlDxw/yBbKJSU0uT7QQaeP4lfZP1PDEXOcDEq8HA/B5OrYZDv/BL1b1HRfRmesRjg==, tarball: https://codeload.github.com/yafred/chessground3D/tar.gz/a9a27dc0d0f707cf7655df76f99dd6c0c4730a17}
+  chessground3D@https://codeload.github.com/yafred/chessground3D/tar.gz/80c07376ce04867c1e49b830a0ea3c5d81792ada:
+    resolution: {gitHosted: true, integrity: sha512-+g0FoPa/QxdE/9qGRzcnhHNVYMsmtiDm7vBGg+mOsR+QmNLF0SWJ8KysagatV7gjqdk9OBl9rPZeTuCW+Rj2dQ==, tarball: https://codeload.github.com/yafred/chessground3D/tar.gz/80c07376ce04867c1e49b830a0ea3c5d81792ada}
     version: 0.1.0
     engines: {node: '>=24', pnpm: '>=12'}
 
@@ -1675,7 +1675,7 @@ snapshots:
       ansi-styles: 4.3.0
       supports-color: 7.2.0
 
-  chessground3D@https://codeload.github.com/yafred/chessground3D/tar.gz/a9a27dc0d0f707cf7655df76f99dd6c0c4730a17:
+  chessground3D@https://codeload.github.com/yafred/chessground3D/tar.gz/80c07376ce04867c1e49b830a0ea3c5d81792ada:
     dependencies:
       three: 0.185.1
 
