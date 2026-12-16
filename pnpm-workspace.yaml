@@ -1,6 +1,6 @@
 allowBuilds:
   '@parcel/watcher': false
-  chessground3D@https://codeload.github.com/yafred/chessground3D/tar.gz/80c07376ce04867c1e49b830a0ea3c5d81792ada: true
+  chessground3D@https://codeload.github.com/yafred/chessground3D/tar.gz/c49663db41de14905bf6bbff06f397934951d68c: true
 minimumReleaseAgeExclude:
   - '@oxfmt/binding-android-arm-eabi@0.64.0'
   - '@oxfmt/binding-android-arm64@0.64.0'
